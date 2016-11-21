@@ -1,6 +1,6 @@
 # Overview
 
-A violin plot is a method of plotting numeric data. It is similar to box plot with a rotated kernel density plot on each side [(Wikipedia)](https://en.wikipedia.org/wiki/Violin_plot).
+A violin plot is a method of plotting numeric data. It is similar to box plot with a rotated kernel density plot on each side ([Wikipedia](https://en.wikipedia.org/wiki/Violin_plot)).
 
 # Example
 Below is a simple plug-and-play example which produces a violin plot of the `MPG_CITY` variable in the `SASHELP.CARS` example dataset.  The output looks like so:
