@@ -8,61 +8,75 @@ __%violinPlot__ only requires two arguments: a dataset and a continuous variable
 
 Additional arguments allow for grouping and panelling, BY-variable output, chart customization, etc.  All arguments are documented [below](https://github.com/RhoInc/sas-violinPlot/wiki/Configuration#parameters).
 
-## Parameters
+# Parameters
 Below is a list of required and optional arguments __%violinPlot__ accepts.
 
-### data
-* [REQUIRED]
+## data
+* REQUIRED
+
 input dataset
 
-### outcomeVar
-* [REQUIRED]
+## outcomeVar
+* REQUIRED
+
 continuous outcome variable
 
-### groupVar
-* [optional]
+## groupVar
+* optional
+
 categorical grouping variable
 
-### panelVar
-* [optional]
+## panelVar
+* optional
+
 categorical paneling variable
 
-### byVar
-* [optional]
+## byVar
+* optional
+
 categorical BY variable
 
-### outPath
-* [optional]
+## outPath
+* optional
+
 output directory
 
-### outName
-* [optional]
+## outName
+* optional
+
 output name
 
-### widthMultiplier
-* [optional]
+## widthMultiplier
+* optional
+
 kernel density width coefficient
 
-### jitterYN
-* [optional]
+## jitterYN
+* optional
+
 display jittered data points?
 
-### quartileYN
-* [optional]
+## quartileYN
+* optional
+
 display color-coded quartiles?
 
-### quartileSymbolsYN
-* [optional]
+## quartileSymbolsYN
+* optional
+
 display quartiles as symbols?
 
-### meanYN
-* [optional]
+## meanYN
+* optional
+
 display means?
 
-### trendLineYN
-* [optional]
+## trendLineYN
+* optional
+
 display a trend line?
 
-### trendStatistic
-* [optional]
+## trendStatistic
+* optional
+
 trend line statistic
