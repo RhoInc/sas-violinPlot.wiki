@@ -1,4 +1,4 @@
-__%violinPlot__ only requires two arguments: a dataset and a continuous variable:
+__%violinPlot__ only requires two arguments: a dataset and a continuous variable.
 
 ```
 %violinPlot
