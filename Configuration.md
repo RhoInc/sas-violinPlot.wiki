@@ -12,71 +12,71 @@ Additional arguments allow for grouping and panelling, BY-variable output, chart
 Below is a list of required and optional arguments __%violinPlot__ accepts.
 
 ## data
-__REQUIRED__
+_required_
 
 input dataset
 
 ## outcomeVar
-__REQUIRED__
+_required_
 
 continuous outcome variable
 
 ## groupVar
-__optional__
+_optional_
 
 categorical grouping variable
 
 ## panelVar
-__optional__
+_optional_
 
 categorical paneling variable
 
 ## byVar
-__optional__
+_optional_
 
 categorical BY variable
 
 ## outPath
-__optional__
+_optional_
 
 output directory
 
 ## outName
-__optional__
+_optional_
 
 output name
 
 ## widthMultiplier
-__optional__
+_optional_
 
 kernel density width coefficient
 
 ## jitterYN
-__optional__
+_optional_
 
 display jittered data points?
 
 ## quartileYN
-__optional__
+_optional_
 
 display color-coded quartiles?
 
 ## quartileSymbolsYN
-__optional__
+_optional_
 
 display quartiles as symbols?
 
 ## meanYN
-__optional__
+_optional_
 
 display means?
 
 ## trendLineYN
-__optional__
+_optional_
 
 display a trend line?
 
 ## trendStatistic
-__optional__
+_optional_
 
 trend line statistic
