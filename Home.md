@@ -8,6 +8,7 @@ Below is a simple plug-and-play example which produces a violin plot of the `MPG
 ![Example](https://github.com/RhoInc/sas-violinPlot/wiki/img/violinPlot-example.png)
 
 ## Plug-and-play example
+Run the code below in your local SAS session.
 
 ```
 /*------------------------------------------------------------------------------------------------\
