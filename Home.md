@@ -7,6 +7,8 @@ Below is a simple plug-and-play example which produces a violin plot of the `MPG
 
 ![Example](https://github.com/RhoInc/sas-violinPlot/wiki/img/violinPlot-example.png)
 
+# Plug-and-play Example
+
 ```
 /*------------------------------------------------------------------------------------------------\
   Include %violinPlot directly from GitHub.
