@@ -1,5 +1,5 @@
 ## Macro parameters
-Below is a list of required and optional arguments to _%violinPlot_.
+Below is a list of required and optional arguments to __%violinPlot__.
 
 ### data
 * [REQUIRED]
