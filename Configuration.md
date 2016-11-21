@@ -1,5 +1,15 @@
-## Macro parameters
-Below is a list of required and optional arguments to __%violinPlot__.
+__%violinPlot__ only requires two arguments: a dataset and a continuous variable:
+
+```
+%violinPlot
+    (data = sashelp.cars
+    ,outcomeVar = mpg_city);
+```
+
+Additional arguments allow for grouping and panelling, BY-variable output, chart customization, etc.  All arguments are documented [below](https://github.com/RhoInc/sas-violinPlot/wiki/Configuration#Parameters).
+
+## Parameters
+Below is a list of required and optional arguments __%violinPlot__ accepts.
 
 ### data
 * [REQUIRED]
