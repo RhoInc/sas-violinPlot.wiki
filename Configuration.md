@@ -6,7 +6,7 @@ __%violinPlot__ only requires two arguments: a dataset and a continuous variable
     ,outcomeVar = mpg_city);
 ```
 
-Additional arguments allow for grouping and panelling, BY-variable output, chart customization, etc.  All arguments are documented [below](https://github.com/RhoInc/sas-violinPlot/wiki/Configuration#Parameters).
+Additional arguments allow for grouping and panelling, BY-variable output, chart customization, etc.  All arguments are documented [below](https://github.com/RhoInc/sas-violinPlot/wiki/Configuration#parameters).
 
 ## Parameters
 Below is a list of required and optional arguments __%violinPlot__ accepts.
