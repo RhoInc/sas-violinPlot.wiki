@@ -1,5 +1,5 @@
 # Overview
-`%violinPlot` only requires two arguments: a dataset and a continuous variable.
+`%violinPlot` only requires two arguments: a dataset and a continuous variable:
 
 ```
 %violinPlot
@@ -7,22 +7,20 @@
     ,outcomeVar = mpg_city);
 ```
 
-Additional arguments allow for grouping and paneling, BY-variable output, chart customization, etc.  All arguments are documented [below](https://github.com/RhoInc/sas-violinPlot/wiki/Configuration#Parameters).
+Additional arguments allow for grouping and paneling, BY-group output, chart customization, etc.  All arguments are documented [below](https://github.com/RhoInc/sas-violinPlot/wiki/Configuration#parameters).
 
 # Parameters
 Below is a list of required and optional arguments `%violinPlot` accepts.
 
-## `data`
-_required_
+## Required arguments
 
+### `data`
 input dataset
 
-## Variable parameters
-
 ### `outcomeVar`
-_required_
-
 continuous outcome variable
+
+## Grouping, paneling, and BY-group arguments
 
 ### `groupVar`
 _optional_
@@ -39,7 +37,7 @@ _optional_
 
 categorical BY variable
 
-## Output parameters
+## Output arguments
 
 ### `outPath`
 _optional_
@@ -55,7 +53,7 @@ output name
 
 **default:** `violinPlot`
 
-## Plotting parameters
+## Plotting arguments
 
 ### `widthMultiplier`
 _optional_
