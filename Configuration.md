@@ -1,4 +1,5 @@
-__%violinPlot__ only requires two arguments: a dataset and a continuous variable.
+# Overview
+`%violinPlot` only requires two arguments: a dataset and a continuous variable.
 
 ```
 %violinPlot
@@ -6,77 +7,101 @@ __%violinPlot__ only requires two arguments: a dataset and a continuous variable
     ,outcomeVar = mpg_city);
 ```
 
-Additional arguments allow for grouping and paneling, BY-variable output, chart customization, etc.  All arguments are documented [below](https://github.com/RhoInc/sas-violinPlot/wiki/Configuration#parameters).
+Additional arguments allow for grouping and paneling, BY-variable output, chart customization, etc.  All arguments are documented [below](https://github.com/RhoInc/sas-violinPlot/wiki/Configuration#Parameters).
 
 # Parameters
-Below is a list of required and optional arguments __%violinPlot__ accepts.
+Below is a list of required and optional arguments `%violinPlot` accepts.
 
-## data
+## `data`
 _required_
 
 input dataset
 
-## outcomeVar
+## Variable parameters
+
+### `outcomeVar`
 _required_
 
 continuous outcome variable
 
-## groupVar
+### `groupVar`
 _optional_
 
 categorical grouping variable
 
-## panelVar
+### `panelVar`
 _optional_
 
 categorical paneling variable
 
-## byVar
+### `byVar`
 _optional_
 
 categorical BY variable
 
-## outPath
+## Output parameters
+
+### `outPath`
 _optional_
 
 output directory
 
-## outName
+**default:** `.` (working directory)
+
+### `outName`
 _optional_
 
 output name
 
-## widthMultiplier
+**default:** `violinPlot`
+
+## Plotting parameters
+
+### `widthMultiplier`
 _optional_
 
 kernel density width coefficient
 
-## jitterYN
+**default:** `1`
+
+### `jitterYN`
 _optional_
 
 display jittered data points?
 
-## quartileYN
+**default:** `Yes`
+
+### `quartileYN`
 _optional_
 
 display color-coded quartiles?
 
-## quartileSymbolsYN
+**default:** `Yes`
+
+### `quartileSymbolsYN`
 _optional_
 
 display quartiles as symbols?
 
-## meanYN
+**default:** `No`
+
+### `meanYN`
 _optional_
 
 display means?
 
-## trendLineYN
+**default:** `Yes`
+
+### `trendLineYN`
 _optional_
 
 display a trend line?
 
-## trendStatistic
+**default:** `Yes`
+
+### `trendStatistic`
 _optional_
 
-trend line statistic
+statistic which trend line connects
+
+**default:** `Median`
